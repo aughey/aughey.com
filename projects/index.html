@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected public projects by John Aughey: Morse practice, embedded Rust, live show tools, radio software, and a few useful experiments.">
+  <meta name="theme-color" content="#14201d">
+  <title>Selected projects · John Aughey</title>
+  <link rel="canonical" href="https://aughey.com/projects/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&amp;family=IBM+Plex+Mono&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/portfolio/site.css">
+  <link rel="stylesheet" href="/assets/portfolio/projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="/">John Aughey</a>
+      <nav aria-label="Main navigation">
+        <a href="/#work">Work</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/overengineered/">Overengineered</a>
+        <a href="/#teaching">Teaching</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <a class="header-link" href="https://github.com/aughey">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <header class="projects-header">
+      <div class="wrap">
+        <p class="label">Outside work</p>
+        <h1>Selected projects</h1>
+        <p class="section-intro">A few things I’ve built around radio, music, live events, and the occasional small problem that grows into software. Here’s a little of the thinking behind them; the code and technical details live on GitHub.</p>
+      </div>
+    </header>
+
+    <section class="section wrap" aria-labelledby="radio-title">
+      <div class="section-heading">
+        <h2 id="radio-title">Back on the air</h2>
+      </div>
+      <p class="section-intro">Returning to amateur radio has given me plenty of reasons to build. Some projects help me practice; others make radio signals easier to see and understand.</p>
+      <article class="featured" id="morse-copy">
+        <div class="featured-copy">
+          <p class="label">Morse practice · Local recognition</p>
+          <h3>Morse Copy</h3>
+          <p>I wanted to practice Morse with a pencil and paper without reaching for the keyboard after every call sign. This trainer lets me answer aloud or with audio from a Morse keyer, then keep practicing without a click between answers. Speech and Morse recognition run on the device, right in the browser.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://aughey.github.io/morse-copy/">Try Morse Copy <span aria-hidden="true">↗</span></a>
+            <a class="text-link secondary" href="https://github.com/aughey/morse-copy" aria-label="Morse Copy source on GitHub">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="project-image">
+          <img src="/assets/portfolio/morse-copy.webp" width="1040" height="700" alt="Morse Copy’s practice screen with call sign controls and audio settings" loading="lazy">
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="project" id="rp-morse">
+          <p class="label">Embedded Rust · Browser simulator</p>
+          <h3>RP Morse</h3>
+          <p>A Morse keyer with a tiny round touch screen makes for an interesting interface problem: speed, paddle activity, decoded letters, and saved messages all need a place. I built the firmware in Rust, with a browser simulator that shares the display renderer. You can explore the controls without assembling the hardware.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://aughey.github.io/rp-morse/">Try the simulator <span aria-hidden="true">↗</span></a>
+            <a class="text-link secondary" href="https://github.com/aughey/rp-morse" aria-label="RP Morse source on GitHub">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project" id="wsjt-rusty">
+          <p class="label">Signal processing · Rust · WebAssembly</p>
+          <h3>wsjt-rusty</h3>
+          <p>WSJT-X has amazing signal processing, but I wasn’t happy with the user experience. I wanted to keep that capability and try my own take on the interface. This Rust port brings FT8 decoding into the browser, with a waterfall, world map, and views that group messages into conversations. The project is about making what’s happening on the air easier to follow.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://aughey.github.io/wsjt-rusty/">Explore the browser app <span aria-hidden="true">↗</span></a>
+            <a class="text-link secondary" href="https://github.com/aughey/wsjt-rusty" aria-label="wsjt-rusty source on GitHub">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project" id="wsprviz">
+          <p class="label">Radio propagation · Maps</p>
+          <h3>WSPRviz</h3>
+          <p>Who heard my transmitter, and what did my receiver hear? WSPRviz puts those two questions on a map using reports from WSPR.live. Filters for time, band, and reported transmit power make it possible to explore where low-power signals were received, with the underlying reports available in a table.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://github.com/aughey/wsprviz">Explore the code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="related-work">More about the hobby: <a class="text-link" href="/blog/rediscovering-amateur-radio/">Rediscovering Amateur Radio</a>.</p>
+    </section>
+
+    <section class="projects-band section" aria-labelledby="events-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="events-title">Music &amp; live events</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project" id="rust-satellite">
+            <p class="label">Rust · Stream Deck · Raspberry Pi</p>
+            <h3>Rust Satellite</h3>
+            <p>I wanted a choir director to be able to adjust microphone faders from a Stream Deck sitting on a piano. The idea was a small Raspberry Pi Zero setup with one cable for power and data. Reimplementing Companion Satellite in Rust led to a gateway that handles image preparation on a larger computer, leaving the small device with less work to do.</p>
+            <p>The native satellite and gateway/leaf approach are in the repository; the microcontroller version is an experiment.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/aughey/rust_satellite">Explore the code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project" id="gala-show-caller">
+            <p class="label">Live production · Browser tools</p>
+            <h3>Gala show caller</h3>
+            <p>I wanted to see what I could build around a gala’s run of show, so I turned the event manual into an editable calling desk with standby and go cues. During the actual show, though, I went back to a printed list and pencil and paper. That was honestly easier to work with. It was a useful experiment, including the reminder that building a tool and preferring it in the moment are two different things.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://aughey.github.io/gala2026/">Explore the calling desk <span aria-hidden="true">↗</span></a>
+              <a class="text-link secondary" href="https://github.com/aughey/gala2026" aria-label="Gala show caller source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="utilities-title">
+      <div class="section-heading">
+        <h2 id="utilities-title">A small useful service</h2>
+      </div>
+      <article class="project" id="zhorten">
+        <p class="label">Rust · Web services</p>
+        <h3>Zhorten</h3>
+        <p>I already had a URL-shortening project and wanted to self-host it on a different platform, particularly Fly.io. That became a challenge: how small could I make it while keeping it fully functional? Zhorten packages short links, QR codes, and a private administration screen into one Rust application with an embedded database. The fun was making the whole service small enough to be easy to host.</p>
+        <div class="project-links">
+          <a class="text-link" href="https://github.com/aughey/zhorten">Explore the code <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="projects-band section" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="more-title">A few more</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <p class="label">Camera control</p>
+            <h3>ZCam Control</h3>
+            <p>A web interface and server for a ZCam on a motorized pan/tilt mount. A project where the software reaches out into the room and moves a camera.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/aughey/zcamcontrol">Explore the code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <p class="label">From the archive · Ruby &amp; USB</p>
+            <h3>MagTek</h3>
+            <p>This older project reads a MagTek magnetic card reader on Linux using Ruby and libusb. It was intended as part of automated checkout for a charity auction: a small hardware bridge with a very specific job.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/aughey/magtek">Explore the code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="related-work">For a smaller Rust example, my <a class="text-link" href="/actor_pattern_with_traits.html">actor-pattern article</a> walks through a trait-based approach alongside the <a class="text-link" href="https://github.com/aughey/rust_actor_pattern">source code</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="wordmark">John Aughey</p>
+      <div class="footer-links">
+        <a href="mailto:jha@aughey.com">Email</a>
+        <a href="https://github.com/aughey">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.youtube.com/channel/UCPRWULtSNqhRhHjBCay18ig">YouTube <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

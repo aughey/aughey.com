@@ -1,0 +1,7 @@
+.projects-header { padding-block: clamp(3rem, 7vw, 6rem); border-bottom: 1px solid var(--line); }
+.projects-header h1 { margin-block: .85rem 1.5rem; font-size: clamp(2.8rem, 7vw, 5.5rem); font-weight: 650; text-wrap: balance; }
+.projects-header .section-intro { margin: 0; font-size: 1.15rem; }
+.masthead [aria-current="page"] { color: var(--lime); text-decoration: underline; text-underline-offset: .3em; }
+.project h3 + p, .project p + p { max-width: 65ch; }
+.featured-copy > p:not(.label) { color: var(--muted); margin-top: .8rem; }
+article[id] { scroll-margin-top: 2rem; }

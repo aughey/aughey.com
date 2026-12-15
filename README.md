@@ -26,3 +26,14 @@ projects including learning game design by creating a virtual world of their hig
 and the above mentioned [trip to I/ITSEC](IITSEC_rk/README.md).
 
 ![alt text](rk_coding/20171101_125429.jpg)
+
+## Blog
+
+Personal reflections live at `/blog/`, with no categories for now. Each post has
+its own `blog/<post-slug>/index.html` page and uses the shared portfolio styles
+plus `assets/portfolio/blog.css` for reading typography.
+
+To add a post, copy an existing post page and update its title, description,
+canonical URL, date (including the `datetime` attribute), and article body. Add
+a dated preview to `blog/index.html`, newest first, and update the featured post
+in the homepage's Blog section.
