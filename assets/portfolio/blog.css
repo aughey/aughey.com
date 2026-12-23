@@ -28,6 +28,9 @@
 }
 
 .blog-body p + p { margin-top: 1.25rem; }
+.blog-body figure { margin-block: 2rem; }
+.blog-body figure img { width: 100%; height: auto; }
+.blog-body figcaption { margin-top: .75rem; color: var(--muted); font-size: .9rem; line-height: 1.6; }
 .blog-body h2 {
   margin-block: 2.75rem 1.25rem;
   font-size: clamp(1.7rem, 4vw, 2.3rem);

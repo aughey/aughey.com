@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A homemade Morse code paddle with magnetic tension, a 3D-printed open frame, and electronics reused from other projects.">
+  <meta name="theme-color" content="#14201d">
+  <title>This is my paddle now · Blog · John Aughey</title>
+  <link rel="canonical" href="https://aughey.com/blog/morse-code-keyer/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&amp;family=IBM+Plex+Mono&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/portfolio/site.css">
+  <link rel="stylesheet" href="/assets/portfolio/blog.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="/">John Aughey</a>
+      <nav aria-label="Main navigation">
+        <a href="/#work">Work</a>
+        <a href="/projects/">Projects</a>
+        <a href="/overengineered/">Overengineered</a>
+        <a href="/#teaching">Teaching</a>
+        <a href="/blog/" aria-current="location">Blog</a>
+      </nav>
+      <a class="header-link" href="https://github.com/aughey">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <article>
+      <header class="blog-header">
+        <div class="wrap">
+          <p class="breadcrumb"><a class="text-link" href="/blog/">← Blog</a></p>
+          <h1>This is my paddle now</h1>
+          <p class="blog-date"><time datetime="2026-12-22">December 22, 2026</time></p>
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="blog-body">
+          <p>When I was young, I had a gold, triangle-shaped Morse code paddle with a plexiglass top. It connected to a black keyer box with a couple of memories. That was the setup I cut my teeth on sending Morse code in amateur radio.</p>
+
+          <p>That paddle means something to me. And I cannot find it.</p>
+
+          <p>I&#x27;ve looked everywhere I can think of in my dad&#x27;s house. I remember setting it aside because I wanted to keep it. It might still be in a box somewhere, but I&#x27;ve been through every box I can imagine looking through, and it hasn&#x27;t turned up.</p>
+
+          <p>Meanwhile, I wanted to do Morse code, and I needed a paddle.</p>
+
+          <p>I was willing to buy one. But the next hamfest was a month away, and I wanted something I could use now. So I made one.</p>
+
+          <h2>Built from what I had</h2>
+
+          <p>This is my own design, with influence from other projects. It&#x27;s 3D printed, and I&#x27;ve gone through many, many iterations to get to this version.</p>
+
+          <figure><img src="photos/keyer-audio.jpg" width="1600" height="1200" alt="Homemade Morse code paddle on a desk, with white printed paddles, exposed hardware, and a round blue display above them." fetchpriority="high"><figcaption>The Pico audio HAT and its audio jacks are visible on the side.</figcaption></figure>
+
+          <p>I was going for something with a bit of a steampunk feel. I wanted the construction to stay open: the hardware, the electronics, the wiring. The inside is kind of a mess, but it&#x27;s exposed on purpose. I didn&#x27;t want to put a box around everything and hide how it was built.</p>
+
+          <p>I also used parts I already had lying around. That helped give it its character.</p>
+
+          <h2>Magnets instead of springs</h2>
+
+          <p>Two opposing rare earth magnets hold the paddles apart and provide the resistance when I press them. They&#x27;re relatively weak by rare earth magnet standards, but that little magnetic field gives the paddles their tension.</p>
+
+          <p>I think my old paddle used magnets too. I&#x27;m not certain, but I knew I didn&#x27;t want a spring in this one.</p>
+
+          <p>I&#x27;m quite happy with how it feels. That&#x27;s a big part of the whole project: this is something I use with my fingertips, and the feel matters.</p>
+
+          <h2>Electronics I already had</h2>
+
+          <p>The unit on top is an RP2040-based touchscreen display that I happened to have lying around. It gives the keyer memories and lets me run the paddle in two different modes.</p>
+
+          <p>On one side is a Pico audio HAT. I send it I2S audio data to play the tones, and I can plug in a set of headphones to listen.</p>
+
+          <p>On the other side is an opto-isolator board left over from another project I never finished. I already had it, so it found a home here. Again, reusing parts.</p>
+
+          <figure><img src="photos/keyer-isolator.jpg" width="1600" height="1200" alt="Side view of the keyer showing the exposed opto-isolator board with green screw terminals and red jumpers." loading="lazy"><figcaption>The opto-isolator board, reused from an unfinished project.</figcaption></figure>
+
+          <figure><img src="photos/keyer-wiring.jpg" width="1600" height="1200" alt="Close-up through the open keyer frame showing jumper wires and exposed pin headers beneath the display." loading="lazy"><figcaption>The view inside. I left the construction open, wiring and all.</figcaption></figure>
+
+          <p>Between the printed parts, the magnets, and the electronics, the result is a bit of a Frankenstein. But it does what I want it to do, and it feels good to use.</p>
+
+          <p>I started building it because I needed something until I could buy a paddle. Now I&#x27;m not going to buy another one.</p>
+
+          <p>This is my paddle now. I like it. I made it. And it&#x27;s mine.</p>
+
+          <p><a class="text-link" href="https://cad.onshape.com/documents/dbafdf5dbdeca378c76e591e/w/30cefa5707fc34d16e0cb643/e/80e7e4a7aea5fb45b1eddc52?renderMode=0&amp;uiState=6b2b45c517c18a5c22241661">View my CAD design in Onshape</a>.</p>
+
+          <p><a class="text-link" href="https://github.com/aughey/rp-morse">The firmware is on GitHub</a>.</p>
+
+          <footer class="blog-end">
+            <a class="text-link" href="/blog/">← All posts</a>
+          </footer>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="wordmark">John Aughey</p>
+      <div class="footer-links">
+        <a href="mailto:jha@aughey.com">Email</a>
+        <a href="https://github.com/aughey">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.youtube.com/channel/UCPRWULtSNqhRhHjBCay18ig">YouTube <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
